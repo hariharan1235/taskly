@@ -1,0 +1,24 @@
+input[type="radio"] 
+{
+    display: none;
+}
+        
+.option_label
+{
+    display: block;
+    text-align: center;
+    padding: 6px 8px;
+    border-radius: 12px;
+    background-color: #F3F4F6;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    color: #5a5d72;
+}
+        
+input[type="radio"]:checked + label 
+{
+    /* background: linear-gradient(135deg, #6a5af9 0%, #4b4efc 100%); */
+    background-color: #1745E8;
+    color: white;
+}

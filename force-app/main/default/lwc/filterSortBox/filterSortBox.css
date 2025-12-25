@@ -1,0 +1,42 @@
+.container
+{
+  display: flex;
+  align-items: center;
+}
+
+.searchTask
+{
+  display: flex;
+  align-items: center;
+  background-color: rgb(235, 235, 235);
+  border-radius: 5px;
+  padding: 7px;
+  width: 300px;
+}
+.searchTask input
+{
+  outline: none;
+  border:none;
+  background-color: rgb(235, 235, 235);
+  margin-left: 5px;
+}
+
+.filter_sort_container
+{
+  margin-left: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.relativebox_filter,.relativebox_sort
+{
+  position: relative;
+}
+.filter_icon,.sort_icon
+{
+  padding: 5px;
+  background-color: rgb(223, 222, 222);
+  border-radius: 2px;
+  cursor: pointer;
+  /* position: relative; */
+}

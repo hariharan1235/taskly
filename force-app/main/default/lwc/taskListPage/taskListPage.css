@@ -1,0 +1,24 @@
+.tasklist_container
+{
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0f0ff;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+/* .task_list {
+   background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f0f0ff;
+  padding: 10px;
+  border-radius: 18px;
+} */
+
+.filter_box_header
+{
+    text-align: center;
+  padding:10px 30px;
+  border-bottom: 1px solid #F5F5F4;
+
+}

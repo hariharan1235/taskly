@@ -1,0 +1,64 @@
+<template>
+    <div class="taskoverview">
+
+        <!-- START Today's TaskList -->
+        <div class="todayTaskList">
+            <div class="header_tasklist">
+                <h1 class="title">Today's Tasks</h1>
+                <div class="newTaskBtn" onclick={handleNewTaskClick}>New Task</div>
+            </div>
+            <template lwc:if={hasTodayTasks}>
+                <div class="tasklist">
+                    <template for:each={todayTaskList} for:item="task" for:index="index">
+                        <c-taskcard key={task.id} taskinfo={task} tasknum={index} onstatuschange={changeTaskStatus}></c-taskcard>
+                    </template>
+                </div>
+            </template>
+            <template lwc:else>
+                <div class="noTaskList">
+                    <h1 class="title">🌵 No Task Today</h1>
+                </div>
+            </template>
+        </div>
+        <!-- END Today's TaskList -->
+
+        <!-- START Upcoming TaskList  -->
+
+        <div class="UpcomingTaskContainer">
+            <div class="header_tasklist">
+                <h1 class="title">Upcoming Tasks</h1>
+            </div>
+
+            <template lwc:if={hasUpcomingTasks}>
+                <template for:each={upcomingTaskList} for:item="taskbyDate">
+                    <div key={taskbyDate.taskDate}>
+                        <div class="futureTasksDate" >
+                            <h1>{taskbyDate.taskDate}</h1>
+                        </div>
+                        <div class="tasklist">
+                            <template for:each={taskbyDate.taskList} for:item="task" for:index="index">
+                                <c-taskcard key={task.id} taskinfo={task} tasknum={index} onstatuschange={changeTaskStatus}></c-taskcard>
+                            </template>
+                        </div>
+                    </div>
+                </template>
+            </template>
+            <template lwc:else>
+                <div class="noTaskList">
+                    <h1 class="title">🌵 No Upcoming Task</h1>
+                </div>
+            </template>
+        </div>
+        <!-- END Upcoming TaskList  -->
+
+    <!-- Task form -->
+    <!-- <c-new-task-form if:true={showTaskCreatePopup} onclose={handleTaskFormPopUpClose}></c-new-task-form> -->
+     <c-task-manager if:true={showTaskCreatePopup} onclose={handleTaskFormPopUpClose} mode="create"></c-task-manager>
+    <!-- Task form -->
+     
+    <!-- custom toast -->
+    <c-custom-toast></c-custom-toast>
+    <!-- custom toast -->
+
+    </div>
+</template>

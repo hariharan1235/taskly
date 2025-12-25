@@ -1,0 +1,10 @@
+<template>
+  <div class="tasklist_container">
+    <div class="task_filters">
+      <c-filter-sort-box onfiltermodified = {handleFilterChange}></c-filter-sort-box>
+    </div>
+    <div class="task_list">
+      <c-task-table all-filters = {allFilter}></c-task-table>
+    </div>
+  </div>
+</template>

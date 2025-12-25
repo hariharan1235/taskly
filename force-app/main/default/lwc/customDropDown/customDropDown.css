@@ -1,0 +1,27 @@
+.slds-input:focus,
+.slds-input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border-color: inherit; /* or set your own color */
+}
+.slds-input
+{
+    border: none !important;
+    background-color: rgb(235, 235, 235) !important; 
+}
+
+.slds-listbox__item:hover
+{
+    border: none !important;
+}
+
+
+.slds-listbox__option:hover
+{
+    background-color: #E5E5E5;
+    box-shadow: none !important;
+}
+.slds-dropdown
+{
+    background-color: rgb(235, 235, 235) !important; 
+}

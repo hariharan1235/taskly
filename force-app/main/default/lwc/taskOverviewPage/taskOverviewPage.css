@@ -1,0 +1,71 @@
+.taskoverview {
+    /* max-width: 1000px; */
+    color: var(--primary-color);
+    padding-inline: 50px;
+     background-color: #ffffff;
+     border-radius: 18px;
+    /* margin: 0 auto; */
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bolder;
+    margin-block: 30px;
+    padding-left: 15px;
+    opacity: 0.9;
+}
+
+.tasklist {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.upcomingTaskHead h1
+{
+    text-align: center;
+}
+
+.header_tasklist {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.newTaskBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: linear-gradient(135deg, #6a5af9 0%, #4b4efc 100%);
+    color: white;
+}
+
+.noTaskList h1
+{
+    text-align: center;
+    font-size: 13px;
+    font-weight: lighter;
+    opacity: 0.8;
+}
+
+.futureTasksDate h1
+{
+    font-size: 14px;
+    font-weight: bolder;
+    margin-block: 20px;
+    padding-left: 15px;
+    opacity: 0.7;
+}
+
+@media screen and (max-width:500px) {
+    .taskoverview {
+        padding-inline: 10px;
+
+    }
+}

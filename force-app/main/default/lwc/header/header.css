@@ -1,0 +1,188 @@
+.header
+{
+    background-color: var(--secondary-bg-color);
+    color: var(--primary-color);
+    height: 13vh;
+    padding-inline:70px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+}
+.header .leftPart
+{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+.header .leftPart .logo h1
+{
+    font-weight: bolder;
+    font-family: Bebas Neue;
+    font-size: 20px;
+    cursor: pointer;
+    color:#ffffff;
+    background-color: rgb(112, 8, 209);
+    padding:5px 10px;
+    border-radius: 5px;
+}
+
+.header .leftPart .navigation_items ol
+{
+    display: flex;
+    gap: 20px;
+}
+.header .leftPart .navigation_items ol li
+{
+    cursor: pointer;
+    opacity: 0.8;
+    font-weight: bold;
+}
+
+.header .leftPart .navigation_items ol li:hover
+{
+    opacity: 1;
+}
+
+.usersAccount
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.userProfile
+{
+    background-color: rgb(167, 212, 233);
+    color: black;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 5px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+
+/* Taskly Logo */
+.logo-container 
+{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+        
+.logo-icon
+{
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, #6a5af9 0%, #4b4efc 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    position: relative;
+    overflow: hidden;
+}
+.logo-icon .checkmark 
+{
+    position: relative;
+    width: 22px;
+    height: 22px;
+}
+        
+.logo-icon .checkmark::before, .logo-icon .checkmark::after 
+{
+    content: "";
+    position: absolute;
+    background: white;
+    border-radius: 2px;
+}
+        
+.logo-icon .checkmark::before 
+{
+    width: 5px;
+    height: 12px;
+    transform: rotate(45deg);
+    left: 7px;
+    top: 4px;
+}
+        
+.logo-icon .checkmark::after 
+{
+    width: 5px;
+    height: 20px;
+    transform: rotate(-45deg);
+    left: 12px;
+    top: -2px;
+}
+        
+.logo-text 
+{
+    font-weight: 700;
+    font-size: 26px;
+    color: #2d2b6d;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+}
+        
+.logo-text span 
+{
+    background: linear-gradient(135deg, #6a5af9 0%, #4b4efc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.logo-text:hover
+{
+    text-decoration: none;
+}
+     
+/* Navigation Menu */
+.nav-menu 
+{
+    display: flex;
+    margin-left: auto;
+}
+        
+.nav-menu a 
+{
+    text-decoration: none;
+    color: #4a5568;
+    font-weight: 500;
+    padding: 10px 18px;
+    margin: 0 5px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+        
+.nav-menu a:hover 
+{
+    background: #f7fafc;
+    color: #4361ee;
+}
+        
+.nav-menu .active 
+{
+    background: #f0f5ff;
+    color: #4361ee;
+}
+
+@media screen and (max-width:500px) 
+{
+    .navigation_items
+    {
+        display: none;
+    }
+    .header
+    {
+        border-radius: 0px;
+        padding-inline:5px 5px;
+    }
+}

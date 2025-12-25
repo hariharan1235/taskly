@@ -1,0 +1,31 @@
+:host {
+  --primary-bg-color: rgb(245, 247, 250);
+  --secondary-bg-color: #ffffff;
+  --section-max-width: 1200px;
+}
+
+.custom_layout {
+  background-color: var(--primary-bg-color);
+}
+
+.header_section {
+  max-width: var(--section-max-width);
+  padding-block: 10px;
+  margin: 0 auto;
+}
+
+::selection {
+  background: yellow;
+  color: black; /* optional: make text readable */
+}
+.content {
+  padding-top: 10px;
+}
+@media screen and (max-width: 500px) {
+  .header_section {
+    padding-block: 0px;
+  }
+  .content {
+    padding-inline: 5px;
+  }
+}

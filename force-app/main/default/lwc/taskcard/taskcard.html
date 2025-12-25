@@ -1,0 +1,21 @@
+<template>
+    <div class="task-card">
+        <div class="task-header">
+            <div class="task-number">#{getTaskNumber}</div>
+            <div class={getStatusclass}>{taskinfo.Status__c}</div>
+        </div>
+        <h3 class="task-title">{taskinfo.Task_name__c}</h3>
+        <div class="task-duration">
+            <i class="fas fa-clock"></i>
+            <span>Duration: {getFormatedStartTime} to {getFormatedEndTime}</span>
+        </div>
+        <div class="task-actions">
+            <div class="task-btn complete" onclick={markComplete}>
+                <i class="fas fa-check"></i> Complete
+            </div>
+            <div class="task-btn edit">
+                <i class="fas fa-edit"></i> Edit
+            </div>
+        </div>
+    </div>
+</template>

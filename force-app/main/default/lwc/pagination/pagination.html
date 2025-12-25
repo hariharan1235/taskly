@@ -1,0 +1,9 @@
+<template>
+     <div class="pagination">
+        <a onclick={goPreviousPage} class="pagination-item arrow">&laquo;</a>
+        <template for:each={paginationInfo} for:item="pageno">
+          <a key={pageno} data-page-num = {pageno} class="pagination-item" onclick={goToPage}>{pageno}</a>
+        </template>
+        <a onclick={goNextPage} class="pagination-item arrow">&raquo;</a>
+     </div>
+</template>

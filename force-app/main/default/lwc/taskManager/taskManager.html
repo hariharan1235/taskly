@@ -1,0 +1,94 @@
+<template>
+    <div class='container'>
+        <div class="task_form">
+            <div class="form_header">
+                <h1>New Task</h1>
+                <!-- <div class="close" onclick={closePopupBox}>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="20" width="15" viewBox="0 0 384 512">
+                        <path fill="#FFFFFF"
+                            d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z" />
+                    </svg>
+                </div> -->
+            </div>
+            <div class="form_body">
+                <div class="slds-grid slds-grid_vertical slds-m-vertical_medium dropdownboxParent">
+                    <div class="slds-col input-group">
+                        <label class="label">Task name</label>
+                        <input type="text" class="Custominput" name="taskname" value={defaultValues.taskName}
+                            disabled={readonly} onfocus={handleshowSuggestList} onblur={HandleHideSuggestList}></input>
+                        <div class="error"></div>
+                    </div>
+                    <template if:true={showSuggestList}>
+                        <div class="suggestList">
+                            <ol>
+                                 <li>Task manage</li>
+                                <li>Taskly</li>
+                                <li>Eat mango</li> 
+                            </ol>
+                        </div>
+                    </template>
+                </div>
+                <div class="slds-grid slds-gutters slds-m-vertical_medium">
+                    <div class="slds-col slds-size_1-of-2 input-group">
+                        <label class="label">Date</label>
+                        <input type="date" class="Custominput" name="date" value={defaultValues.date}></input>
+                        <div class="error"></div>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2 input-group">
+                        <label class="label">Start</label>
+                        <input type="time" class="Custominput" name="starttime" value={defaultValues.starttime}></input>
+                        <div class="error"></div>
+                    </div>
+                </div>
+                <div class="slds-grid slds-gutters slds-m-vertical_medium">
+                    <div class="slds-col slds-size_1-of-2 input-group">
+                        <label class="label">End</label>
+                        <input type="time" class="Custominput" name="endtime" value={defaultValues.endtime}></input>
+                        <div class="error"></div>
+                    </div>
+                </div>
+                <div class="slds-grid slds-gutters slds-m-vertical_medium">
+                    <div class="slds-col slds-size_1-of-2 input-group">
+                        <c-custom-drop-down options={statusOptions} label="status" name="status" default-value="All"></c-custom-drop-down>
+                    </div>
+                </div>
+                <!-- <div class="catogory_inputGroup">
+                    <div class="catogory_label slds-m-vertical_medium">
+                        <label class="label">Category</label>
+                    </div>
+                    <div class="slds-grid slds-gutters slds-m-vertical_medium">
+                        <div class="slds-col slds-size_3-of-12">
+                            <input type="radio" value="office work" id="office" name="catogory"></input>
+                            <label for="office" class="option_label">Office work</label>
+                        </div>
+                        <div class="slds-col slds-size_3-of-12">
+                            <input type="radio" value="personal work" id="personalwork" name="catogory"></input>
+                            <label for="personalwork" class="option_label">Personal work</label>
+                        </div>
+                        <div class="slds-col slds-size_3-of-12">
+                            <input type="radio" id="wellness" value="wellness" name="catogory"></input>
+                            <label for="wellness" class="option_label">Wellnesss</label>
+                        </div>
+                        <div class="slds-col slds-size_3-of-12">
+                            <input type="radio" id="other" value="others" name="catogory"></input>
+                            <label for="other" class="option_label">Others</label>
+                        </div>
+                    </div>
+                    <div class="catogoryError"></div>
+                </div> -->
+                <div class="slds-grid slds-grid_vertical slds-m-vertical_medium">
+                    <div class="slds-col input-group">
+                        <label class="label">Commands</label>
+                        <input type="text" class="Custominput" name="commands" value={defaultValues.commands}></input>
+                        <div class="error"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="form_footer">
+                <div class="btn">Cancel</div>
+                <div class="btn" onclick={handleSave}>Save</div>
+            </div>
+        </div>
+    </div>
+    <div class="backdrop"></div>
+</template>

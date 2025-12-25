@@ -1,0 +1,90 @@
+.relativebox_filter
+{
+  position: relative;
+}
+
+.filter_icon,.sort_icon
+{
+  padding: 5px;
+  background-color: rgb(223, 222, 222);
+  border-radius: 2px;
+  cursor: pointer;
+}
+.filter_icon svg
+{
+  fill: #000000;
+}
+/* .filter_icon.active
+{
+
+} */
+.filter_icon.active svg
+{
+  fill: #f5715f;
+}
+.filter_box
+{
+  position: absolute;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  border-radius: 5px;
+  z-index: 1000;
+  top: 101%;
+  left: 0px;
+  transform: translateY(10px);
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+.filter_list
+{
+    padding: 10px;
+    width: 500px;
+    /* background-color: rgb(243, 243, 243); */
+    border-radius: 10px;
+}
+.header
+{
+    padding-block: 10px;
+    border-bottom: 1px solid rgb(243, 243, 243);
+}
+.header h1
+{
+    text-align: center;
+   
+}
+
+.input-group {
+  width: 100%;
+  margin-block: 5px 10px;
+}
+
+/* Stylish input */
+.input-group input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s ease;
+  /*background: #f9f9f9;*/
+}
+
+/* On focus */
+.input-group input:focus {
+  border-color: #4f46e5; /* nice indigo accent */
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2);
+}
+
+/* Placeholder style */
+.input-group input::placeholder {
+  color: #888;
+  font-style: italic;
+}
+
+
+.footer
+{
+    display: flex;
+    justify-content: space-between;
+}

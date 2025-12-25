@@ -1,0 +1,120 @@
+/* Task Card */
+.task-card 
+{
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+    border: 1px solid #f0f0ff;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}       
+.task-card:hover 
+{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(107, 90, 249, 0.1);
+}       
+.task-card::before 
+{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(to bottom, #6a5af9, #4b4efc);
+    border-radius: 18px 0 0 18px;
+}    
+.task-header 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}  
+.task-number 
+{
+    font-size: 14px;
+    font-weight: 600;
+    color: #6a5af9;
+    background: #f0f2ff;
+    padding: 4px 10px;
+    border-radius: 20px;
+}  
+.task-category 
+{
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+        
+.completed { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+.inprogress { background: linear-gradient(135deg, #ff6b6b 0%, #ffa8a8 100%); }
+.study { background: linear-gradient(135deg, #ffa502 0%, #ffeaa7 100%); }
+.health { background: linear-gradient(135deg, #74b9ff 0%, #a29bfe 100%); }
+        
+.task-title 
+{
+    font-size: 18px;
+    font-weight: 600;
+    color: #2d2b6d;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}     
+.task-duration 
+{
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    background: #f8f9ff;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #5a5d72;
+}      
+.task-duration i 
+{
+    margin-right: 10px;
+    color: #6a5af9;
+}     
+.task-actions 
+{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0ff;
+}    
+.task-btn 
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}     
+.task-btn i 
+{
+    margin-right: 6px;
+}      
+.task-btn.complete 
+{
+    background: linear-gradient(135deg, #6a5af9 0%, #4b4efc 100%);
+    color: white;
+}      
+.task-btn.edit 
+{
+    background: #f0f2ff;
+    color: #5a5d72;
+}  
+.task-btn:hover 
+{
+    transform: translateY(-2px);
+}
