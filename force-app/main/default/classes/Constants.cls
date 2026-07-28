@@ -16,5 +16,8 @@ public class Constants
     //Log Entry level
     public static final String LOG_LEVEL_INFO = 'INFO';
     public static final String LOG_LEVEL_ERROR = 'ERROR';
+
+    // new constant for test
+    public static final String TEST_1 = 'Test demo';
     
 }
